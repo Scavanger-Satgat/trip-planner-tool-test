@@ -1,0 +1,33 @@
+{
+  "trip_title": "배포 테스트",
+  "start_date": "2026-08-01",
+  "end_date": "2026-08-02",
+  "meta_chips": [
+    "테스트"
+  ],
+  "rental_car_day": null,
+  "days": [
+    {
+      "day_number": 1,
+      "date_label": "8/1",
+      "theme_label": "테스트",
+      "title": "1일차",
+      "subtitle": "",
+      "stats": [],
+      "stops": [
+        {
+          "name": "을숙도생태공원",
+          "address_hint": "부산광역시 사하구 낙동대로398번길 12",
+          "category": "activity",
+          "location_note": "사하구"
+        }
+      ],
+      "transit_notes": [],
+      "cards": [],
+      "callouts": [],
+      "alt_line": ""
+    }
+  ],
+  "pool": [],
+  "footer_notes": []
+}
